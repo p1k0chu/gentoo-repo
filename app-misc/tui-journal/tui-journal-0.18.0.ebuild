@@ -334,6 +334,8 @@ CRATES="
 	zmij@1.0.23
 "
 
+RUST_MIN_VER="1.92.0"
+
 inherit cargo
 
 DESCRIPTION="Your journal app if you live in a terminal"
