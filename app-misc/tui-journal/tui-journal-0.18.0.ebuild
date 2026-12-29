@@ -347,9 +347,20 @@ LICENSE="MIT"
 # Dependent crate licenses
 LICENSE+=" Apache-2.0 BSD Boost-1.0 MIT MPL-2.0 Unicode-3.0 ZLIB"
 SLOT="0"
-KEYWORDS="amd64"
+KEYWORDS="~amd64"
 IUSE="json +sqlite vjournal"
 REQUIRED_USE="|| ( json sqlite vjournal )"
+
+DEPEND="
+	dev-libs/libgit2:0/1.9
+	dev-libs/openssl:0/3
+	net-libs/llhttp:0/9.4
+	dev-libs/libpcre2:0/3
+	>=net-libs/libssh2-1.11.1
+	>=sys-libs/zlib-1.4
+"
+
+RDEPEND="${DEPEND}"
 
 src_configure() {
 	local myfeatures=(
