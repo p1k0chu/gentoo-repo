@@ -337,7 +337,7 @@ CRATES="
 inherit cargo
 
 DESCRIPTION="Your journal app if you live in a terminal"
-HOMEPAGE=""
+HOMEPAGE="https://github.com/AmmarAbouZor/tui-journal"
 SRC_URI="
 	https://github.com/AmmarAbouZor/tui-journal/archive/refs/tags/v0.18.0.tar.gz
 	${CARGO_CRATE_URIS}
